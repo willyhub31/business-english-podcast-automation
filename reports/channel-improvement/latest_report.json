@@ -1,6 +1,6 @@
 {
   "status": "auth_failed",
-  "generated_at": "2026-11-29T14:35:08.091820+00:00",
+  "generated_at": "2026-11-30T17:28:21.828758+00:00",
   "channel_title": "The French Pod Club",
   "error_type": "RuntimeError",
   "error": "YouTube OAuth token is expired or revoked. Re-authenticate locally and update the GitHub secret YOUTUBE_TOKEN_PICKLE_B64.",
